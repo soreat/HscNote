@@ -102,12 +102,42 @@
 
         <style>
             /* ==========================================================
-           🎨 THEME & CALLOUT CUSTOMIZATION
-           ========================================================== */
-            @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap");
+   🎨 THEME & CALLOUT CUSTOMIZATION
+   ========================================================== */
+
+            @font-face {
+                font-family: "Hind Siliguri";
+                src: url("./fonts/Hind%20Siliguri%20Regular.woff2")
+                    format("woff2");
+                font-weight: 400;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Hind Siliguri";
+                src: url("./fonts/Hind%20Siliguri%20Medium.woff2")
+                    format("woff2");
+                font-weight: 500;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Hind Siliguri";
+                src: url("./fonts/Hind%20Siliguri%20SemiBold.woff2")
+                    format("woff2");
+                font-weight: 600;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Hind Siliguri";
+                src: url("./fonts/Hind%20Siliguri%20Bold.woff2") format("woff2");
+                font-weight: 700;
+                font-style: normal;
+            }
 
             :root {
-                --custom-main-font: "Inter", "Hind Siliguri", sans-serif;
+                --custom-main-font: "Hind Siliguri", sans-serif;
                 --callout-bg-start: 0.05;
                 --callout-bg-end: 0.01;
                 --callout-border-opacity: 0.2;
