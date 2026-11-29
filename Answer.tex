@@ -1,0 +1,280 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.2cm]{geometry}
+\usepackage{fontspec}
+\usepackage[bengali, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans Bengali}
+\babelfont[english]{rm}{Noto Sans}
+\usepackage{enumitem}
+\setlist[itemize]{label=-}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{উত্তরপত্র (সৃজনশীল ও বহুনির্বাচনি অভীক্ষা)}} \\[4pt]
+    {\large \textbf{বিষয়: পদার্থবিজ্ঞান প্রথম পত্র}} \\[2pt]
+    অধ্যায় ৩: গতিবিদ্যা (রৈখিক গতি)
+\end{center}
+
+\vspace{2pt}
+\hrule
+\vspace{10pt}
+
+% ============================================================
+% ==================== CQ 1 & SOLUTION =======================
+% ============================================================
+\noindent{\large \textbf{সৃজনশীল প্রশ্ন ১:}}
+
+একটি বাস স্থিরাবস্থা থেকে $2\text{ m s}^{-2}$ সমত্বরণে চলতে শুরু করল। ঠিক একই সময়ে $10\text{ m s}^{-1}$ সমবেগে দৌড়াতে সক্ষম একজন ব্যক্তি বাসটি ধরার জন্য বাসের পেছন থেকে দৌড়াতে শুরু করল।
+
+\begin{enumerate}[label=\textbf{\alph*.}, leftmargin=2.2em, itemsep=2pt]
+    \item[(ক)] বেগ বনাম সময় লেখচিত্রের আবদ্ধ ক্ষেত্রফল কী নির্দেশ করে? \hfill ১
+    \item[(খ)] কোনো বস্তুর ত্বরণ $2\text{ m s}^{-2}$ বলতে কী বুঝ? \hfill ২
+    \item[(গ)] যাত্রা শুরুর কতক্ষণ পর বাসটির বেগ ব্যক্তির বেগের সমান হবে এবং উক্ত সময়ে বাসটি কত দূরত্ব অতিক্রম করবে? \hfill ৩
+    \item[(ঘ)] ব্যক্তিটি বাস থেকে $25\text{ m}$ এর বেশি পেছনে থাকলে বাসটি ধরতে পারবে না--- উক্তিটির যথার্থতা গাণিতিকভাবে বিশ্লেষণ কর। \hfill ৪
+\end{enumerate}
+
+\vspace{4pt}
+\noindent\textbf{সমাধান:}
+
+\vspace{2pt}
+\noindent\textbf{(ক)} বেগ বনাম সময় লেখচিত্রের আবদ্ধ ক্ষেত্রফল সরণ নির্দেশ করে।
+
+\vspace{4pt}
+\noindent\textbf{(খ)} কোনো বস্তুর ত্বরণ $2\text{ m s}^{-2}$ বলতে বোঝায় বস্তুটির বেগের পরিবর্তনের হার $2\text{ m s}^{-2}$। অর্থাৎ প্রতি সেকেন্ডে বস্তুটির বেগ $2\text{ m s}^{-1}$ করে বৃদ্ধি পায়।
+
+অন্যভাবে বলা যায়, ত্বরণ, $a = \dfrac{v\text{ (বেগ)}}{\text{সময় } (t)} = \dfrac{10\text{ m s}^{-1}}{5\text{ s}} = 2\text{ m s}^{-2}$। অর্থাৎ কোনো কণা $5\text{ s}$ সময়ে $10\text{ m s}^{-1}$ বেগ অর্জন করলে তার ত্বরণ $2\text{ m s}^{-2}$ হবে।
+
+\vspace{4pt}
+\noindent\textbf{(গ)}\hspace{0.4em}\begin{tabular}[t]{@{}p{0.53\linewidth}|p{0.36\linewidth}@{}}
+আমরা জানি, & উদ্দীপক হতে পাই, \\
+$\quad v = u + at$ & বাসের আদিবেগ, $u = 0\text{ m s}^{-1}$ \\
+$\Rightarrow 10 = 0 + 2 \times t$ & বাসের ত্বরণ, $a = 2\text{ m s}^{-2}$ \\
+$\Rightarrow 2t = 10$ & ব্যক্তির সমবেগ, $v = 10\text{ m s}^{-1}$ \\
+$\therefore t = 5\text{ s}$ & সময়, $t = ?$ \\
+& অতিক্রান্ত দূরত্ব, $s = ?$ \\
+আবার, & \\
+$\quad s = ut + \dfrac{1}{2}at^2$ & \\
+$\Rightarrow s = 0 \times 5 + \dfrac{1}{2} \times 2 \times (5)^2$ & \\
+$\therefore s = 25\text{ m}$ &
+\end{tabular}
+
+\vspace{4pt}
+অতএব, যাত্রা শুরুর $5\text{ s}$ পর বাসটির বেগ ব্যক্তির বেগের সমান হবে এবং উক্ত সময়ে বাসটি $25\text{ m}$ দূরত্ব অতিক্রম করবে। \textbf{(Ans.)}
+
+\vspace{4pt}
+\noindent\textbf{(ঘ)} ধরি, ব্যক্তিটি বাস থেকে $d$ দূরত্ব পেছনে ছিল এবং যাত্রা শুরুর $t$ সময় পর ব্যক্তিটি বাসটিকে ধরতে সক্ষম হয়।
+
+\begin{tabular}[t]{@{}p{0.56\linewidth}|p{0.39\linewidth}@{}}
+$t$ সময়ে বাসটির অতিক্রান্ত দূরত্ব, & উদ্দীপক হতে পাই, \\
+$\quad s_1 = ut + \dfrac{1}{2}at^2 = 0 + \dfrac{1}{2} \times 2 \times t^2 = t^2$ & বাসের আদিবেগ, $u = 0\text{ m s}^{-1}$ \\
+$t$ সময়ে ব্যক্তিটির অতিক্রান্ত দূরত্ব, & বাসের ত্বরণ, $a = 2\text{ m s}^{-2}$ \\
+$\quad s_2 = vt = 10t$ & ব্যক্তির সমবেগ, $v = 10\text{ m s}^{-1}$
+\end{tabular}
+
+\vspace{4pt}
+শর্তমতে, ব্যক্তিটি বাসটিকে ধরতে হলে,
+\begin{align*}
+s_2 &= s_1 + d \\
+\Rightarrow 10t &= t^2 + d \\
+\Rightarrow t^2 - 10t + d &= 0 \\
+\Rightarrow t &= \frac{-(-10) \pm \sqrt{(-10)^2 - 4 \times 1 \times d}}{2 \times 1} \\
+\therefore t &= \frac{10 \pm \sqrt{100 - 4d}}{2}
+\end{align*}
+
+সময় $t$-এর মান বাস্তব হতে হলে বর্গমূলের ভেতরের রাশিটি অঋণাত্মক হতে হবে। অর্থাৎ,
+\begin{align*}
+100 - 4d &\ge 0 \\
+\Rightarrow 4d &\le 100 \\
+\therefore d &\le 25\text{ m}
+\end{align*}
+
+লক্ষ্য করি, $d > 25\text{ m}$ হলে সময় $t$-এর মান অবাস্তব হয়। অতএব, ব্যক্তিটি বাস থেকে $25\text{ m}$ এর বেশি পেছনে থাকলে বাসটি ধরতে পারবে না--- উক্তিটি যথার্থ। \textbf{(Ans.)}
+
+\vspace{12pt}
+\hrule
+\vspace{10pt}
+
+% ============================================================
+% ==================== CQ 2 & SOLUTION =======================
+% ============================================================
+\noindent{\large \textbf{সৃজনশীল প্রশ্ন ২:}}
+
+রনি ও মনি দুই ভাই তাদের $100\text{ m}$ উঁচু অ্যাপার্টমেন্টের ভবনের ছাদের কিনারা থেকে সমান ভরের দুটি বল ছোঁড়ে। রনি $30\text{ m s}^{-1}$ বেগে খাড়া উপরের দিকে আর মনি $30\text{ m s}^{-1}$ বেগে খাড়া নিচের দিকে বল ছোঁড়ে।
+
+\begin{enumerate}[label=\textbf{\alph*.}, leftmargin=2.2em, itemsep=2pt]
+    \item[(ক)] পড়ন্ত বস্তুর ত্বরণ বলতে কী বোঝায়? \hfill ১
+    \item[(খ)] সমবেগে চলমান বস্তুর ক্ষেত্রে অবস্থান বনাম সময় লেখচিত্র কীরূপ হবে এঁকে ব্যাখ্যা করো। \hfill ২
+    \item[(গ)] মনির বলটি কত সময় পর ভূমিতে আঘাত করবে? \hfill ৩
+    \item[(ঘ)] কার নিক্ষিপ্ত বল ভূমিতে বালির মধ্যে বেশি পরিমাণ প্রবেশ করবে? গাণিতিক বিশ্লেষণের মাধ্যমে ব্যাখ্যা করো। \hfill ৪
+\end{enumerate}
+
+\vspace{4pt}
+\noindent\textbf{সমাধান:}
+
+\vspace{2pt}
+\noindent\textbf{(ক)} অভিকর্ষের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর বেগ বৃদ্ধির হারকে পড়ন্ত বস্তুর ত্বরণ বলে।
+
+\vspace{4pt}
+\noindent\textbf{(খ)} ছক কাগজে $x$-অক্ষ বরাবর সময় ($t$) এবং $y$-অক্ষ বরাবর অবস্থান ($s$) নিয়ে অবস্থান বনাম সময় লেখচিত্র আঁকলে সেটি নিম্নরূপ হবে:
+
+\vspace{4pt}
+\noindent\begin{minipage}[t]{0.54\linewidth}
+\vspace{0pt}
+\begin{enumerate}[label=\roman*., leftmargin=1.8em, itemsep=3pt]
+    \item এটি একটি সরলরেখা।
+    \item আদি অবস্থান ($x_0 = 0$) শূন্য হলে সরলরেখাটি মূল বিন্দুগামী এবং আদি অবস্থান ($x_0 \neq 0$) শূন্য না হলে সরলরেখাটি $y$ অক্ষকে ছেদকারী সরলরেখা হবে।
+    \item সরলরেখার ঢাল $\left(\dfrac{\Delta x}{\Delta t}\right)$ যা বেগ নির্দেশ করে।
+\end{enumerate}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[scale=0.95]
+    \draw[->, thick] (0,0) -- (4.2,0) node[right] {$x$};
+    \draw[->, thick] (0,0) -- (0,3.5) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \node[below] at (2.1,-0.15) {সময় ($t$) সে.};
+    \node[rotate=90, above] at (-0.15,1.75) {অবস্থান ($s$)};
+    \draw[thick] (0,0.4) -- (3.5,3.2);
+    \coordinate (A) at (1.0,1.2);
+    \coordinate (B) at (2.8,2.64);
+    \coordinate (C) at (2.8,1.2);
+    \draw (A) -- (C) -- (B);
+    \node[above left] at (A) {$A$};
+    \node[above left] at (B) {$B$};
+    \node[below right] at (C) {$C$};
+    \node[below] at (1.9,1.2) {$\Delta t$};
+    \node[right] at (2.8,1.92) {$\Delta x$};
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{6pt}
+\noindent\textbf{(গ)}
+$\quad v_1^2 = v_{0_1}^2 + 2gh_1$ & আবার, $v_2^2 = v_{0_2}^2 + 2gh_2$ \\
+$\Rightarrow v_1^2 = 0^2 + 2 \times 9.8 \times 191.84$ & বা, $v_2^2 = (30)^2 + 2 \times 9.8 \times 100$ \\
+$\Rightarrow v_1^2 = 3.76 \times 10^3$ & বা, $v_2^2 = 900 + 1960$ \\
+$\therefore v_1 = 61.32\text{ m s}^{-1}$ & বা, $v_2^2 = 2860$ \\
+& $\therefore v_2 = 53.48\text{ m s}^{-1}$
+\end{tabular}
+
+\vspace{4pt}
+লক্ষ্য করি, $v_1 > v_2$। অতএব রনির বলটি ভূমিতে বালির মধ্যে বেশি পরিমাণ প্রবেশ করবে। \textbf{(Ans.)}
+
+\vspace{12pt}
+\hrule
+\vspace{10pt}
+
+% ============================================================
+% ==================== CQ 3 & SOLUTION =======================
+% ============================================================
+\noindent{\large \textbf{সৃজনশীল প্রশ্ন ৩:}}
+
+একটি বৈদ্যুতিক ফ্যানের রেগুলেটর $3$ দাগে রাখলে ফ্যানটি প্রতি মিনিটে $1500$ বার ঘুরে। সুইচ বন্ধ করলে এটি $1$ মিনিট পর থেমে যায়। রেগুলেটর $5$ দাগে রাখলে সর্বোচ্চ মিনিটে $1800$ বার ঘুরে। তখন সুইচ বন্ধ করলে এটি $1.5$ মিনিট পর বন্ধ হয়।
+
+\begin{enumerate}[label=\textbf{\alph*.}, leftmargin=2.2em, itemsep=2pt]
+    \item[(ক)] বৃত্তাকার গতি কী? \hfill ১
+    \item[(খ)] ঘূর্ণন অক্ষের সাপেক্ষে বৈদ্যুতিক পাখার সকল বিন্দুর কৌণিক বেগ সমান কেন? \hfill ২
+    \item[(গ)] ফ্যানটির সর্বোচ্চ কৌণিক ত্বরণ কত? \hfill ৩
+    \item[(ঘ)] রেগুলেটরের স্থান পরিবর্তন করার ফলে ফ্যানটি বন্ধ হওয়ার আগে অতিরিক্ত কতবার ঘুরবে গাণিতিকভাবে বিশ্লেষণ করো। \hfill ৪
+\end{enumerate}
+
+\vspace{4pt}
+\noindent\textbf{সমাধান:}
+
+\vspace{2pt}
+\noindent\textbf{(ক)} গতিশীল বস্তুকণার গতিপথ বৃত্তাকার হলে তার গতিকে বৃত্তাকার গতি বলে।
+
+\vspace{4pt}
+\noindent\textbf{(খ)} পাখার প্রতিটি কণা ঘূর্ণন অক্ষের সাপেক্ষে সমান সময়ে সমান কোণ উৎপন্ন করে অর্থাৎ সমান সময়ে সমান কৌণিক দূরত্ব অতিক্রম করে। যেহেতু, প্রতিটি কণাই সমান সময়ে সমান কোণ এবং সমান কৌণিক দূরত্ব অতিক্রম করবে এতে বলা যায় কৌণিক বেগ ধ্রুব থাকে।
+
+\vspace{4pt}
+\noindent\textbf{(গ)} যেহেতু, $\dfrac{1500\text{ rev/min}}{1\text{ min}} > \dfrac{1800\text{ rev/min}}{1.5\text{ min}}$, প্রথম ক্ষেত্রে ফ্যানটির কৌণিক ত্বরণ সর্বোচ্চ হবে।
+
+এক্ষেত্রে, আদি কৌণিক বেগ,
+\begin{align*}
+\omega_i &= \frac{1500\text{ rev}}{60\text{ s}} \\
+&= \frac{1500 \times 2\pi}{60}\text{ rad/s} \\
+&= 157\text{ rad/s}
+\end{align*}
+শেষ কৌণিক বেগ, $\omega_f = 0\text{ rad/s}$ এবং সময়কাল, $t = 1\text{ min} = 60\text{ s}$
+
+তাহলে, কৌণিক ত্বরণ,
+\begin{align*}
+\alpha_1 &= \frac{\omega_f - \omega_i}{t} \\
+&= \frac{0 - 157}{60}\text{ rad s}^{-2} \\
+&= -2.62\text{ rad s}^{-2}
+\end{align*}
+অতএব, সর্বোচ্চ কৌণিক ত্বরণ $-2.62\text{ rad s}^{-2}$ \textbf{(Ans.)}
+
+\vspace{4pt}
+\noindent\textbf{(ঘ)} প্রথম ক্ষেত্রে, আদি কৌণিক বেগ, $\omega_i = 157\text{ rad s}^{-1}$ [‘গ’ হতে] \\
+শেষ কৌণিক বেগ, $\omega_f = 0\text{ rad s}^{-1}$ \\
+সময়কাল, $t = 1\text{ min} = 60\text{ s}$
+
+সুতরাং, এক্ষেত্রে ফ্যানটি বন্ধ হওয়ার আগে কৌণিক দূরত্ব অতিক্রম করবে,
+\begin{align*}
+\theta_1 &= \left(\frac{\omega_i + \omega_f}{2}\right)t \\
+&= \frac{157 + 0}{2} \times 60\text{ rad} \\
+&= 4710\text{ rad} = 750\text{ rev}
+\end{align*}
+
+দ্বিতীয় ক্ষেত্রে, আদি কৌণিক বেগ,
+\begin{align*}
+\omega_i &= \frac{1800\text{ rev}}{60\text{ s}} \\
+&= 30 \times 2\pi\text{ rad s}^{-1} \\
+&= 188.4\text{ rad s}^{-1}
+\end{align*}
+শেষ কৌণিক বেগ, $\omega_f = 0\text{ rad s}^{-1}$ \\
+সময়কাল, $t = 1.5\text{ min} = 90\text{ s}$
+
+সুতরাং এক্ষেত্রে ফ্যানটি বন্ধ হওয়ার আগে কৌণিক দূরত্ব অতিক্রম করবে,
+\begin{align*}
+\theta_2 &= \left(\frac{\omega_i + \omega_f}{2}\right)t \\
+&= \frac{188.4 + 0}{2} \times 90\text{ rad} \\
+&= 8478\text{ rad} = 1350\text{ rev}
+\end{align*}
+
+অতএব, রেগুলেটরের স্থান পরিবর্তন করার ফলে ফ্যানটি বন্ধ হওয়ার আগে অতিরিক্ত $(1350 - 750) = 600$ বার ঘুরবে। \textbf{(Ans.)}
+
+\newpage
+
+% ============================================================
+% ==================== MCQ ANSWER KEY ========================
+% ============================================================
+\begin{center}
+    {\Large \textbf{বহুনির্বাচনি অভীক্ষার উত্তরমালা (MCQ Answer Key)}}
+\end{center}
+
+\vspace{6pt}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{@{}clcl@{}}
+\toprule
+\textbf{নং} & \textbf{সঠিক উত্তর} & \textbf{নং} & \textbf{সঠিক উত্তর} \\
+\midrule
+১। & (খ) দ্রুতি & ১১। & (ঘ) অভিকর্ষ বল \\
+২। & (খ) $|\vec{v}|$ & ১২। & (খ) $16\text{ ft}$ \\
+৩। & (গ) $25.25\text{ m/s}$ & ১৩। & (খ) $1:4:9$ \\
+৪। & (ঘ) $10$ & ১৪। & (ক) $1\text{ s}$ \\
+৫। & (গ) ii ও iii & ১৫। & (ঘ) $1470\text{ m}$ \\
+৬। & (খ) i ও iii & ১৬। & (ক) $20\text{ m s}^{-1}$ \\
+৭। & (খ) ত্বরণ শূন্য হয় & ১৭। & (গ) $78\text{ m s}^{-1}$ \\
+৮। & (ক) সমানুপাতিক & ১৮। & (ঘ) $88\text{ s}$ \\
+৯। & (খ) গ্যালিলিও & ১৯। & (খ) $\dfrac{4v_0^2}{g}$ \\
+১০। & (খ) ৩টি & ২০। & (গ) $3\text{ sec}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}
